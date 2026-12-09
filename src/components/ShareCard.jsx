@@ -114,8 +114,9 @@ const ShareCard = forwardRef(function ShareCard({ data, theme = 'nebula', hideAv
           )}
           <div className="flex items-center justify-between text-[11px] text-white/60">
             <span className="font-mono">{link}</span>
-            <span>A year written in code.</span>
+            <span>Get yours ↓</span>
           </div>
+          <p className="mt-1 font-mono text-[11px] text-white/80">github-wrapped.udaygundu17.workers.dev</p>
         </div>
       </div>
     </div>
