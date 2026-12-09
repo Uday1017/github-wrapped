@@ -1,0 +1,40 @@
+{
+  "_note": "Fictional demo data used by Demo Mode. Not a real GitHub user.",
+  "profile": {
+    "login": "nova-demo",
+    "name": "Nova Lin",
+    "avatar_url": null,
+    "bio": "Building tiny tools and big side projects. Coffee-powered, dark-mode only.",
+    "created_at": "2018-03-14T09:12:00Z",
+    "public_repos": 18,
+    "followers": 214,
+    "following": 87,
+    "html_url": null,
+    "location": "Somewhere on the internet",
+    "company": null,
+    "blog": null
+  },
+  "repos": [
+    { "name": "pixel-forge", "description": "A tiny canvas engine for generative pixel art.", "language": "TypeScript", "stargazers_count": 412, "forks_count": 38, "fork": false, "pushed_at": "2026-11-28T21:04:00Z", "created_at": "2024-02-01T10:00:00Z", "html_url": null },
+    { "name": "terminal-garden", "description": "Grow ASCII plants in your terminal while your tests run.", "language": "Rust", "stargazers_count": 268, "forks_count": 21, "fork": false, "pushed_at": "2026-10-03T23:41:00Z", "created_at": "2025-05-11T10:00:00Z", "html_url": null },
+    { "name": "commit-poet", "description": "Turns your git log into haiku-style release notes.", "language": "Python", "stargazers_count": 157, "forks_count": 12, "fork": false, "pushed_at": "2026-12-02T01:13:00Z", "created_at": "2026-01-09T10:00:00Z", "html_url": null },
+    { "name": "focus-timer", "description": "A distraction-free pomodoro timer for the menu bar.", "language": "Swift", "stargazers_count": 64, "forks_count": 5, "fork": false, "pushed_at": "2026-06-17T19:22:00Z", "created_at": "2023-08-20T10:00:00Z", "html_url": null },
+    { "name": "dotfiles", "description": "My shell, editor and terminal setup.", "language": "Shell", "stargazers_count": 41, "forks_count": 9, "fork": false, "pushed_at": "2026-11-30T22:10:00Z", "created_at": "2018-04-01T10:00:00Z", "html_url": null },
+    { "name": "recipe-api", "description": "REST API for a home recipe collection.", "language": "Go", "stargazers_count": 23, "forks_count": 3, "fork": false, "pushed_at": "2026-04-02T12:00:00Z", "created_at": "2025-11-02T10:00:00Z", "html_url": null },
+    { "name": "portfolio", "description": "Personal website.", "language": "JavaScript", "stargazers_count": 12, "forks_count": 2, "fork": false, "pushed_at": "2026-09-14T15:30:00Z", "created_at": "2021-01-15T10:00:00Z", "html_url": null },
+    { "name": "weather-cli", "description": null, "language": "Python", "stargazers_count": 8, "forks_count": 0, "fork": false, "pushed_at": "2025-03-22T10:00:00Z", "created_at": "2022-06-10T10:00:00Z", "html_url": null },
+    { "name": "ml-notebooks", "description": "Experiments with small language models.", "language": "Jupyter Notebook", "stargazers_count": 19, "forks_count": 4, "fork": false, "pushed_at": "2026-08-08T02:44:00Z", "created_at": "2024-10-01T10:00:00Z", "html_url": null },
+    { "name": "hackathon-2019", "description": null, "language": "JavaScript", "stargazers_count": 2, "forks_count": 0, "fork": false, "pushed_at": "2019-11-03T10:00:00Z", "created_at": "2019-11-01T10:00:00Z", "html_url": null },
+    { "name": "type-scale", "description": "Generate modular type scales from the CLI.", "language": "TypeScript", "stargazers_count": 31, "forks_count": 2, "fork": false, "pushed_at": "2026-07-19T20:00:00Z", "created_at": "2025-07-01T10:00:00Z", "html_url": null },
+    { "name": "game-of-life", "description": "Conway's Game of Life in WebGL.", "language": "TypeScript", "stargazers_count": 14, "forks_count": 1, "fork": false, "pushed_at": "2026-02-11T23:00:00Z", "created_at": "2023-02-11T10:00:00Z", "html_url": null },
+    { "name": "markdown-slides", "description": "Write slides in markdown, present in the browser.", "language": "JavaScript", "stargazers_count": 9, "forks_count": 1, "fork": false, "pushed_at": "2024-12-01T10:00:00Z", "created_at": "2022-12-01T10:00:00Z", "html_url": null },
+    { "name": "kotlin-playground", "description": null, "language": "Kotlin", "stargazers_count": 1, "forks_count": 0, "fork": false, "pushed_at": "2023-05-05T10:00:00Z", "created_at": "2023-05-01T10:00:00Z", "html_url": null },
+    { "name": "css-art", "description": "Single-div CSS illustrations.", "language": "CSS", "stargazers_count": 27, "forks_count": 3, "fork": false, "pushed_at": "2026-05-25T18:00:00Z", "created_at": "2024-05-25T10:00:00Z", "html_url": null },
+    { "name": "awesome-cli-tools", "description": "Fork of a curated list.", "language": null, "stargazers_count": 0, "forks_count": 0, "fork": true, "pushed_at": "2024-01-01T10:00:00Z", "created_at": "2024-01-01T10:00:00Z", "html_url": null },
+    { "name": "advent-of-code", "description": "Solutions, mostly in Rust.", "language": "Rust", "stargazers_count": 6, "forks_count": 0, "fork": false, "pushed_at": "2026-12-08T06:00:00Z", "created_at": "2022-12-01T10:00:00Z", "html_url": null },
+    { "name": "budget-bot", "description": null, "language": "Python", "stargazers_count": 3, "forks_count": 0, "fork": false, "pushed_at": "2025-01-12T10:00:00Z", "created_at": "2024-12-20T10:00:00Z", "html_url": null }
+  ],
+  "yearly": { "prs": 47, "issues": 19 },
+  "activityHours": [9, 6, 3, 1, 0, 0, 0, 1, 2, 4, 5, 6, 4, 5, 6, 7, 8, 9, 10, 12, 15, 18, 20, 16],
+  "calendar": { "seed": 1337, "baseRate": 0.62, "weekendBoost": 1.35, "busyMonths": [2, 3, 9, 10] }
+}

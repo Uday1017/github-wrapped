@@ -1,0 +1,24 @@
+{
+  "roasts": [
+    { "rule": "manyReposFewStars", "text": "{repos} public repositories and {stars} stars total. That's a lot of art in a gallery nobody's visited yet." },
+    { "rule": "missingDescriptions", "text": "{noDesc} of your repos have no description. Mysterious. Or lazy. We'll let the README decide. Oh wait." },
+    { "rule": "oneLanguageDominates", "text": "{topLangPct}% {topLang}. At this point it's not a favourite language, it's a personality." },
+    { "rule": "staleRepos", "text": "{stale} repos haven't been touched in over a year. They're not abandoned, they're 'stable'." },
+    { "rule": "noBio", "text": "No bio. Bold choice. Let the code speak, even if the code mostly says 'initial commit'." },
+    { "rule": "lowContributions", "text": "{contributions} contributions this year. Your keyboard is in excellent condition." },
+    { "rule": "highContributions", "text": "{contributions} contributions this year. Touch grass. Then commit about it." },
+    { "rule": "nightOwl", "text": "{nightPct}% of your activity happens at night. Your bug reports must read like ghost stories." },
+    { "rule": "forkHeavy", "text": "{forks} forked repos on your profile. Collecting other people's code like it's trading cards." },
+    { "rule": "followingMoreThanFollowers", "text": "Following {following}, followed by {followers}. The algorithm hasn't found you yet. Neither has anyone else." },
+    { "rule": "fallback", "text": "Your profile is so clean we couldn't find anything to roast. That's suspicious in itself." }
+  ],
+  "compliments": [
+    { "rule": "stars", "text": "{stars} stars across your work. People don't star things by accident." },
+    { "rule": "polyglot", "text": "{langCount} languages in your toolbox. You adapt to the problem, not the other way round." },
+    { "rule": "streak", "text": "A {streak}-day streak. That's discipline most people only talk about." },
+    { "rule": "prs", "text": "{prs} pull requests opened this year. You don't just use code, you improve it." },
+    { "rule": "veteran", "text": "{years} years on GitHub. You've seen frameworks rise and fall and you're still shipping." },
+    { "rule": "popularRepo", "text": "{topRepo} is your crowd favourite with {topRepoStars} stars. Somebody out there depends on it." },
+    { "rule": "fallback", "text": "Every repo is proof you started something. Most people never do." }
+  ]
+}

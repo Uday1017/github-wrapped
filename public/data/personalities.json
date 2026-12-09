@@ -1,0 +1,79 @@
+{
+  "night-owl": {
+    "title": "The Night Owl",
+    "badge": "🦉",
+    "gradient": ["#2E7BFF", "#9D4DFF"],
+    "description": "While the rest of the world sleeps, your terminal glows. A big share of your public activity lands after 10pm or before 5am.",
+    "taglines": [
+      "Moonlight is just a dark theme for the sky.",
+      "Your best commits come with a side of midnight.",
+      "Sleep is a feature request you keep deferring."
+    ]
+  },
+  "repository-collector": {
+    "title": "The Repository Collector",
+    "badge": "🗂️",
+    "gradient": ["#9D4DFF", "#FF7AC6"],
+    "description": "Every idea deserves a repo, and you make sure it gets one. Your profile is a gallery of experiments, tools and side quests.",
+    "taglines": [
+      "git init is your love language.",
+      "One more repo won't hurt. It never does.",
+      "A museum of ideas, curated by you."
+    ]
+  },
+  "open-source-explorer": {
+    "title": "The Open Source Explorer",
+    "badge": "🧭",
+    "gradient": ["#2E7BFF", "#5EE6C9"],
+    "description": "Your code travels. Pull requests, issues and contributions show up well beyond your own repositories.",
+    "taglines": [
+      "Other people's codebases are your passport stamps.",
+      "You leave every repo a little better than you found it.",
+      "Fork, fix, PR, repeat."
+    ]
+  },
+  "consistent-builder": {
+    "title": "The Consistent Builder",
+    "badge": "🧱",
+    "gradient": ["#5EE6C9", "#9D4DFF"],
+    "description": "Showing up is your superpower. Your contribution graph has rhythm: regular activity and streaks that kept going.",
+    "taglines": [
+      "Small commits, every day, forever.",
+      "Your contribution graph has a heartbeat.",
+      "Momentum is a habit you never broke."
+    ]
+  },
+  "polyglot-developer": {
+    "title": "The Polyglot Developer",
+    "badge": "🌐",
+    "gradient": ["#FF7AC6", "#2E7BFF"],
+    "description": "You don't pick a language, you pick the right tool. Your repositories span many languages and you move between them easily.",
+    "taglines": [
+      "Fluent in many syntaxes, accent-free in all.",
+      "You dream in more than one language.",
+      "Hello, world. In every dialect."
+    ]
+  },
+  "weekend-hacker": {
+    "title": "The Weekend Hacker",
+    "badge": "🛹",
+    "gradient": ["#FFB347", "#FF7AC6"],
+    "description": "Saturdays and Sundays are when the real building happens. Your weekends carry far more than their share of contributions.",
+    "taglines": [
+      "Monday to Friday is the warm-up.",
+      "Weekend plans: ship it.",
+      "Brunch? After this commit."
+    ]
+  },
+  "code-wanderer": {
+    "title": "The Code Wanderer",
+    "badge": "✨",
+    "gradient": ["#9D4DFF", "#2E7BFF"],
+    "description": "Your public story is just getting started. A few repos, a few sparks, and plenty of room for the next big thing.",
+    "taglines": [
+      "Every legend starts with an initial commit.",
+      "The best chapter is the one you write next.",
+      "Quiet now. Loud soon."
+    ]
+  }
+}
